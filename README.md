@@ -34,6 +34,7 @@ company, and I use AI to automate the work around it.
 I test before I automate and give scripts only the rights they need. How AI work gets checked depends on the risk:
 
 - **Routine:** Claude Code runs in auto mode, which often spots dangerous steps better than a manual check.
+- **Second opinion:** for important code, I also have OpenAI Codex review what Claude has written.
 - **High severity:** I review the code myself.
 - **Changes in Entra ID or Microsoft 365:** always reviewed by me before anything is written.
 
