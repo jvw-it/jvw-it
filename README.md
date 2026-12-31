@@ -22,6 +22,12 @@ company, and I use AI to automate the work around it.
 - **Local models:** LM Studio and Ollama, for data that should not leave the building
 - **People:** I help colleagues use AI in their own work
 
+## Featured project
+
+**[squid-egress-guard](https://github.com/jvw-it/squid-egress-guard):** a Debian home server that reaches the internet
+only through Squid, with a block list, a lock that undoes itself, and an n8n report in which a local model explains
+blocked sites.
+
 ## What I work with
 
 - **Main workspace:** Visual Studio Code, where I run PowerShell, Claude Code and my other tools
