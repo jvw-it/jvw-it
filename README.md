@@ -7,7 +7,11 @@ AI takes over routine work, while fixed rules and people keep control.
 > Schwerpunkt Identität und Sicherheit. Ich baue Automatisierungen, in denen KI die Routine übernimmt und feste Regeln
 > und Menschen die Kontrolle behalten. KI wird fester Bestandteil der Arbeit, und das möchte ich mitgestalten.
 
-## Featured project
+## Featured projects
+
+**[Glasshouse](https://github.com/jvw-it/glasshouse):** shows in plain words what an AI assistant may do on a computer
+and which combinations are dangerous. Fixed rules decide, the AI only explains.
+Built with Python and Claude Code. The demo and the code are open to invited people.
 
 **[squid-egress-guard](https://github.com/jvw-it/squid-egress-guard):** a home server that reaches the internet only
 through a filter. Once a day, an n8n workflow reports what was blocked, and an AI model that runs at home explains it.
